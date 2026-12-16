@@ -26,3 +26,6 @@ resource "aws_instance" "name-3" {
     instance_type = "t2.medium"
     subnet_id     = aws_subnet.name-2.id
 }
+resource "aws_s3_bucket" "name-2" {
+  bucket = "lupin-nit-testing-dev-enviroment"
+}
