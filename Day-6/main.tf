@@ -21,3 +21,8 @@ resource "aws_subnet" "name-2" {
     cidr_block = "10.0.1.0/25"
 }
 
+resource "aws_instance" "name-3" {
+    ami           = "ami-0b371e9137cb26847" # Replace with a valid AMI ID for your region
+    instance_type = "t2.medium"
+    subnet_id     = aws_subnet.name-2.id
+}
