@@ -29,3 +29,6 @@ resource "aws_instance" "name-3" {
 resource "aws_s3_bucket" "name-2" {
   bucket = "lupin-nit-testing-dev-enviroment"
 }
+resource "aws_s3_bucket" "name-3" {
+  bucket = "lupin-nit-dev-enviroment"
+}
